@@ -1,0 +1,53 @@
+.contact-form__content {
+  margin: 0 auto;
+  max-width: 1230px;
+}
+.contact-form__heading {
+  text-align: center;
+}
+.form {
+  margin: 0 auto;
+  width: 70%;
+  text-align: center;
+}
+.form__group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.form__group-content {
+  width: 600px;
+}
+.form__separated {
+  display: flex;
+  justify-content: space-between;
+}
+.form__separated--text {
+  width: 250px;
+}
+.form__input {
+  display: flex;
+}
+.form__input input {
+  width: 100%;
+}
+.form__input select {
+  width: 50%;
+}
+.form__input textarea {
+  width: 100%;
+  height: 70px;
+}
+
+.form__radio {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+}
+.form__radio-button {
+  margin-left: 10px;
+}
+.form__radio-button input {
+  margin-right: 5px;
+}

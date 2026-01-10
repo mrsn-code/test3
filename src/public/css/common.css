@@ -1,0 +1,25 @@
+.header {
+  background-color: #fff;
+  border-bottom: solid #000;
+}
+.header__inner {
+  position: relative;
+  max-width: 1230px;
+  height: 70px;
+  margin: 0 auto;
+  padding: 20px 15px;
+}
+
+.header__logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-decoration: none;
+  font-size: 24px;
+}
+.header__nav {
+  position: absolute;
+  left: 80%;
+  border: solid red;
+  padding: 5px 15px;
+}

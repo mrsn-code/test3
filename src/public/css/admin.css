@@ -1,0 +1,8 @@
+.admin__content {
+  width: 70%;
+  margin: 0 auto;
+}
+.search-form {
+  display: flex;
+  justify-content: space-between;
+}
