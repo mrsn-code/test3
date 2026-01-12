@@ -24,23 +24,9 @@ class ContactController extends Controller
 
     $categories = Category::all();
     $category = $categories->firstWhere('id', $contact->category_id);
-    var_dump($contact->tel);
     return view('confirm', compact('contact', 'category'));
   }
-  // public function confirm(ContactRequest $request) {
-  //   $tel = $request['tel_first'].$request['tel_second'].$request['tel_third'];
-  //   $contact = $request->only([
-  //     'last_name', 'first_name',
-  //     'gender', 'email',
-  //     'tel_first', 'tel_second', 'tel_third',
-  //     'address', 'building', 'category_id', 'detail'
-  //   ]);
-  //   $contact['tel'] = $tel;
 
-  //   $categories = Category::all();
-  //   $category = $categories->firstWhere('id', $contact['category_id']);
-  //   return view('confirm', compact('contact', 'category'));
-  // }
   public function store(Request $request) {
     if ($request->action === 'submit') {
       Contact::create($request->except('action'));

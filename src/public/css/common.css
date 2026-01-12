@@ -1,6 +1,6 @@
 .header {
   background-color: #fff;
-  border-bottom: solid #000;
+  border-bottom: 1px solid #ecebea;
 }
 .header__inner {
   position: relative;
@@ -16,10 +16,13 @@
   transform: translateX(-50%);
   text-decoration: none;
   font-size: 24px;
+  color: #8a7868;
 }
 .header__nav {
   position: absolute;
   left: 80%;
-  border: solid red;
+  background: #f4f4f4;
+  border: 1px solid #8a7868;
   padding: 5px 15px;
+  cursor: pointer;
 }

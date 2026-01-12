@@ -21,4 +21,9 @@ Route::post('/confirm', [ContactController::class, 'confirm']);
 Route::post('/thanks', [ContactController::class, 'store']);
 
 Route::get('/admin', [AuthController::class, 'success'])->middleware('auth');
+
 Route::get('/search', [AdminController::class, 'search']);
+Route::get('/reset', [AdminController::class, 'reset']);
+Route::get('/export', [AdminController::class, 'export']);
+Route::get('/admin/{contact}', [AdminController::class, 'show']);
+Route::delete('/delete', [AdminController::class, 'destroy']);

@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.form')
 @section('css')
 <link rel="stylesheet" href="{{asset('css/index.css')}}">
 @endsection
@@ -37,13 +37,16 @@
       <div class="form__group-content">
         <div class="form__radio">
           <div class="form__radio-button">
-            <input type="radio" name="gender" id="male" value="1" checked><label for="male">男性</label>
+            <input type="radio" name="gender" id="male" value="1"
+            {{old('gender', session('form.gender', '1'))=='1' ? 'checked':''}}><label for="male">男性</label>
           </div>
           <div class="form__radio-button">
-            <input type="radio" name="gender" id="female" value="2"><label for="female">女性</label>
+            <input type="radio" name="gender" id="female" value="2"
+            {{old('gender', session('form.gender', '1'))=='2' ? 'checked':''}}><label for="female">女性</label>
           </div>
           <div class="form__radio-button">
-            <input type="radio" name="gender" id="other" value="3"><label for="other">その他</label>
+            <input type="radio" name="gender" id="other" value="3"
+            {{old('gender', session('form.gender', '1'))=='3' ? 'checked':''}}><label for="other">その他</label>
           </div>
         </div>
         <div class="form__error">
@@ -131,7 +134,8 @@
           <select name="category_id">
             <option value="" selected>選択してください</option>
             @foreach($categories as $category)
-              <option value="{{$category->id}}">{{$category->content}}</option>
+              <option value="{{$category->id}}"
+              {{old('category_id', session('form.category_id', ''))==$category->id ? 'selected':''}}>{{$category->content}}</option>
             @endforeach
           </select>
         </div>

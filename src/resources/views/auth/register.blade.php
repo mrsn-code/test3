@@ -17,24 +17,33 @@
       <div class="form__group-title">
         お名前
       </div>
-      <div class="form__group-content">
-        <input type="text" name="name" placeholder="例:山田　太郎">
+      <input class="form__group-content" type="text" name="name" placeholder="例:山田　太郎">
+      <div class="form__error">
+          @error('name')
+            {{$message}}
+          @enderror
       </div>
     </div>
     <div class="form__group">
       <div class="form__group-title">
         メールアドレス
       </div>
-      <div class="form__group-content">
-        <input type="text" name="email" placeholder="例:test@example.com">
+      <input class="form__group-content" type="text" name="email" placeholder="例:test@example.com">
+      <div class="form__error">
+          @error('email')
+            {{$message}}
+          @enderror
       </div>
     </div>
     <div class="form__group">
       <div class="form__group-title">
         パスワード
       </div>
-      <div class="form__group-content">
-        <input type="text" name="password" placeholder="例:coachtech1106">
+      <input class="form__group-content" type="text" name="password" placeholder="例:coachtech1106">
+      <div class="form__error">
+          @error('password')
+            {{$message}}
+          @enderror
       </div>
     </div>
     <div class="form__button">
